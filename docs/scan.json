@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-11",
-  "generated_at": "2026-12-13 18:25 IST",
+  "generated_at": "2026-12-13 18:37 IST",
   "partial_bar_dropped": false,
-  "universe_source": "built-in snapshot (2026-12-09)",
+  "universe_source": "NSE live list (2026-12-13)",
   "rs_reference": "Nifty 500 (489 stocks)",
   "benchmark": {
     "close": 24227.25,
