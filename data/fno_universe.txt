@@ -1,4 +1,4 @@
-# NSE F&O stocks, fetched 2026-12-13
+# NSE F&O stocks, fetched 2026-12-14
 360ONE
 AMBER
 ANANDRATHI
