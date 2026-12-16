@@ -1,21 +1,21 @@
 {
   "as_of": "2026-12-15",
-  "generated_at": "2026-12-16 11:38 IST",
-  "partial_bar_dropped": true,
-  "universe_source": "NSE live list (2026-12-16)",
+  "generated_at": "2026-12-17 02:54 IST",
+  "partial_bar_dropped": false,
+  "universe_source": "NSE live list (2026-12-17)",
   "rs_reference": "Nifty 500 (489 stocks)",
   "benchmark": {
-    "close": 24223.099609375,
-    "sma200": 22846.89755859375,
+    "close": 24200.5,
+    "sma200": 22851.4128125,
     "above_200": true,
-    "date": "2026-12-14",
-    "ret_3m": 5.5070489873142
+    "date": "2026-12-15",
+    "ret_3m": 5.438007053165417
   },
   "funnel": {
     "universe": 218,
     "scanned": 218,
     "liquid": 214,
-    "template": 86,
+    "template": 87,
     "tier_a_qualifiers": 18,
     "shown": 10
   },
@@ -47,7 +47,7 @@
       "symbol": "ACUTAAS",
       "industry": "Healthcare",
       "close": 4189.7,
-      "rs": 98,
+      "rs": 97,
       "pct_below_high": 4.39,
       "pct_above_ema20": 1.5,
       "avg_value_cr": 166.1,
@@ -97,18 +97,18 @@
       "rank": 4,
       "symbol": "ANANDRATHI",
       "industry": "Financial Services",
-      "close": 2440.0,
-      "rs": 91,
-      "pct_below_high": 1.55,
-      "pct_above_ema20": 1.33,
-      "avg_value_cr": 53.1,
+      "close": 2414.4,
+      "rs": 90,
+      "pct_below_high": 2.58,
+      "pct_above_ema20": 0.24,
+      "avg_value_cr": 57.7,
       "high52": 2478.4,
-      "atr": 31.73,
-      "entry": 2480.9,
-      "stop": 2433.2,
-      "risk_pct": 1.92,
-      "t1": 2552.5,
-      "t2": 2624.0
+      "atr": 32.52,
+      "entry": 2477.5,
+      "stop": 2428.7,
+      "risk_pct": 1.97,
+      "t1": 2550.7,
+      "t2": 2623.9
     },
     {
       "rank": 5,
@@ -129,6 +129,23 @@
     },
     {
       "rank": 6,
+      "symbol": "TECHM",
+      "industry": "Information Technology",
+      "close": 958.35,
+      "rs": 89,
+      "pct_below_high": 2.1,
+      "pct_above_ema20": 3.37,
+      "avg_value_cr": 516.1,
+      "high52": 978.9,
+      "atr": 27.39,
+      "entry": 979.9,
+      "stop": 938.8,
+      "risk_pct": 4.19,
+      "t1": 1041.5,
+      "t2": 1103.2
+    },
+    {
+      "rank": 7,
       "symbol": "NYKAA",
       "industry": "Consumer Services",
       "close": 376.8,
@@ -143,23 +160,6 @@
       "risk_pct": 3.99,
       "t1": 407.95,
       "t2": 431.0
-    },
-    {
-      "rank": 7,
-      "symbol": "TECHM",
-      "industry": "Information Technology",
-      "close": 958.35,
-      "rs": 88,
-      "pct_below_high": 2.1,
-      "pct_above_ema20": 3.37,
-      "avg_value_cr": 516.1,
-      "high52": 978.9,
-      "atr": 27.39,
-      "entry": 979.9,
-      "stop": 938.8,
-      "risk_pct": 4.19,
-      "t1": 1041.5,
-      "t2": 1103.2
     },
     {
       "rank": 8,
@@ -183,7 +183,7 @@
       "symbol": "DLF",
       "industry": "Realty",
       "close": 810.25,
-      "rs": 86,
+      "rs": 85,
       "pct_below_high": 0.7,
       "pct_above_ema20": 3.07,
       "avg_value_cr": 214.3,
@@ -251,6 +251,18 @@
       "status": "6.2% above 20-EMA"
     },
     {
+      "symbol": "NAVINFLUOR",
+      "industry": "Chemicals",
+      "close": 11776.0,
+      "rs": 98,
+      "pct_below_high": 0.88,
+      "pct_above_ema20": 9.17,
+      "avg_value_cr": 228.1,
+      "high52": 11880.0,
+      "atr": 321.0,
+      "status": "9.2% above 20-EMA"
+    },
+    {
       "symbol": "SONACOMS",
       "industry": "Automobile and Auto Components",
       "close": 999.0,
@@ -266,25 +278,13 @@
       "symbol": "ACUTAAS",
       "industry": "Healthcare",
       "close": 4189.7,
-      "rs": 98,
+      "rs": 97,
       "pct_below_high": 4.39,
       "pct_above_ema20": 1.5,
       "avg_value_cr": 166.1,
       "high52": 4382.3,
       "atr": 133.14,
       "status": "Tier A"
-    },
-    {
-      "symbol": "NAVINFLUOR",
-      "industry": "Chemicals",
-      "close": 11726.0,
-      "rs": 97,
-      "pct_below_high": 1.13,
-      "pct_above_ema20": 9.76,
-      "avg_value_cr": 229.0,
-      "high52": 11860.0,
-      "atr": 326.54,
-      "status": "9.8% above 20-EMA"
     },
     {
       "symbol": "KALYANKJIL",
@@ -313,14 +313,14 @@
     {
       "symbol": "MOTILALOFS",
       "industry": "Financial Services",
-      "close": 1309.5,
+      "close": 1304.8,
       "rs": 95,
-      "pct_below_high": 0.61,
-      "pct_above_ema20": 6.68,
-      "avg_value_cr": 176.5,
-      "high52": 1317.5,
-      "atr": 42.77,
-      "status": "6.7% above 20-EMA"
+      "pct_below_high": 1.89,
+      "pct_above_ema20": 5.66,
+      "avg_value_cr": 180.9,
+      "high52": 1330.0,
+      "atr": 42.65,
+      "status": "5.7% above 20-EMA"
     },
     {
       "symbol": "COFORGE",
@@ -385,14 +385,14 @@
     {
       "symbol": "FORCEMOT",
       "industry": "Automobile and Auto Components",
-      "close": 25650.0,
+      "close": 25745.0,
       "rs": 92,
-      "pct_below_high": 2.75,
-      "pct_above_ema20": 15.12,
-      "avg_value_cr": 286.3,
+      "pct_below_high": 2.39,
+      "pct_above_ema20": 13.86,
+      "avg_value_cr": 292.7,
       "high52": 26374.97,
-      "atr": 885.17,
-      "status": "15.1% above 20-EMA"
+      "atr": 874.08,
+      "status": "13.9% above 20-EMA"
     },
     {
       "symbol": "MAHABANK",
@@ -421,13 +421,13 @@
     {
       "symbol": "ANANDRATHI",
       "industry": "Financial Services",
-      "close": 2440.0,
-      "rs": 91,
-      "pct_below_high": 1.55,
-      "pct_above_ema20": 1.33,
-      "avg_value_cr": 53.1,
+      "close": 2414.4,
+      "rs": 90,
+      "pct_below_high": 2.58,
+      "pct_above_ema20": 0.24,
+      "avg_value_cr": 57.7,
       "high52": 2478.4,
-      "atr": 31.73,
+      "atr": 32.52,
       "status": "Tier A"
     },
     {
@@ -443,6 +443,18 @@
       "status": "Tier A"
     },
     {
+      "symbol": "TECHM",
+      "industry": "Information Technology",
+      "close": 958.35,
+      "rs": 89,
+      "pct_below_high": 2.1,
+      "pct_above_ema20": 3.37,
+      "avg_value_cr": 516.1,
+      "high52": 978.9,
+      "atr": 27.39,
+      "status": "Tier A"
+    },
+    {
       "symbol": "NYKAA",
       "industry": "Consumer Services",
       "close": 376.8,
@@ -452,18 +464,6 @@
       "avg_value_cr": 174.0,
       "high52": 384.55,
       "atr": 10.22,
-      "status": "Tier A"
-    },
-    {
-      "symbol": "TECHM",
-      "industry": "Information Technology",
-      "close": 958.35,
-      "rs": 88,
-      "pct_below_high": 2.1,
-      "pct_above_ema20": 3.37,
-      "avg_value_cr": 516.1,
-      "high52": 978.9,
-      "atr": 27.39,
       "status": "Tier A"
     },
     {
@@ -491,18 +491,6 @@
       "status": "10.1% below high"
     },
     {
-      "symbol": "DLF",
-      "industry": "Realty",
-      "close": 810.25,
-      "rs": 86,
-      "pct_below_high": 0.7,
-      "pct_above_ema20": 3.07,
-      "avg_value_cr": 214.3,
-      "high52": 816.0,
-      "atr": 18.88,
-      "status": "Tier A"
-    },
-    {
       "symbol": "BHEL",
       "industry": "Capital Goods",
       "close": 433.8,
@@ -513,6 +501,18 @@
       "high52": 464.0,
       "atr": 12.84,
       "status": "6.5% below high"
+    },
+    {
+      "symbol": "DLF",
+      "industry": "Realty",
+      "close": 810.25,
+      "rs": 85,
+      "pct_below_high": 0.7,
+      "pct_above_ema20": 3.07,
+      "avg_value_cr": 214.3,
+      "high52": 816.0,
+      "atr": 18.88,
+      "status": "Tier A"
     },
     {
       "symbol": "PNB",
@@ -623,6 +623,18 @@
       "status": "Qualifies, outside top 10"
     },
     {
+      "symbol": "MOTHERSON",
+      "industry": "Automobile and Auto Components",
+      "close": 169.0,
+      "rs": 83,
+      "pct_below_high": 3.42,
+      "pct_above_ema20": 1.72,
+      "avg_value_cr": 343.4,
+      "high52": 174.98,
+      "atr": 5.87,
+      "status": "Qualifies, outside top 10"
+    },
+    {
       "symbol": "RADICO",
       "industry": "Fast Moving Consumer Goods",
       "close": 4400.0,
@@ -635,28 +647,16 @@
       "status": "8.5% below high"
     },
     {
-      "symbol": "MOTHERSON",
-      "industry": "Automobile and Auto Components",
-      "close": 169.0,
+      "symbol": "BANKINDIA",
+      "industry": "Financial Services",
+      "close": 174.39,
       "rs": 82,
-      "pct_below_high": 3.42,
-      "pct_above_ema20": 1.72,
-      "avg_value_cr": 343.4,
-      "high52": 174.98,
-      "atr": 5.87,
-      "status": "Qualifies, outside top 10"
-    },
-    {
-      "symbol": "PRESTIGE",
-      "industry": "Realty",
-      "close": 1795.0,
-      "rs": 82,
-      "pct_below_high": 5.12,
-      "pct_above_ema20": 3.2,
-      "avg_value_cr": 182.1,
-      "high52": 1891.9,
-      "atr": 61.49,
-      "status": "5.1% below high"
+      "pct_below_high": 5.22,
+      "pct_above_ema20": 4.47,
+      "avg_value_cr": 253.3,
+      "high52": 184.0,
+      "atr": 5.67,
+      "status": "5.2% below high"
     },
     {
       "symbol": "UNIONBANK",
@@ -671,16 +671,16 @@
       "status": "6.4% below high"
     },
     {
-      "symbol": "BANKINDIA",
-      "industry": "Financial Services",
-      "close": 173.11,
+      "symbol": "MARICO",
+      "industry": "Fast Moving Consumer Goods",
+      "close": 955.0,
       "rs": 81,
-      "pct_below_high": 5.92,
-      "pct_above_ema20": 4.2,
-      "avg_value_cr": 254.6,
-      "high52": 184.0,
-      "atr": 5.79,
-      "status": "5.9% below high"
+      "pct_below_high": 0.61,
+      "pct_above_ema20": 3.13,
+      "avg_value_cr": 195.6,
+      "high52": 960.9,
+      "atr": 18.69,
+      "status": "Qualifies, outside top 10"
     },
     {
       "symbol": "PETRONET",
@@ -707,40 +707,28 @@
       "status": "6.9% below high"
     },
     {
-      "symbol": "MARICO",
-      "industry": "Fast Moving Consumer Goods",
-      "close": 940.0,
+      "symbol": "INDIGO",
+      "industry": "Services",
+      "close": 5793.0,
       "rs": 80,
-      "pct_below_high": 2.18,
-      "pct_above_ema20": 1.84,
-      "avg_value_cr": 195.7,
-      "high52": 960.9,
-      "atr": 18.97,
+      "pct_below_high": 0.5,
+      "pct_above_ema20": 3.53,
+      "avg_value_cr": 446.6,
+      "high52": 5822.0,
+      "atr": 129.19,
       "status": "Qualifies, outside top 10"
     },
     {
       "symbol": "PERSISTENT",
       "industry": "Information Technology",
       "close": 6406.5,
-      "rs": 80,
+      "rs": 79,
       "pct_below_high": 2.23,
       "pct_above_ema20": 2.54,
       "avg_value_cr": 337.2,
       "high52": 6552.65,
       "atr": 176.8,
-      "status": "Qualifies, outside top 10"
-    },
-    {
-      "symbol": "360ONE",
-      "industry": "Financial Services",
-      "close": 1285.0,
-      "rs": 79,
-      "pct_below_high": 0.68,
-      "pct_above_ema20": 5.39,
-      "avg_value_cr": 104.7,
-      "high52": 1293.8,
-      "atr": 33.7,
-      "status": "RS 79 < 80; 5.4% above 20-EMA"
+      "status": "RS 79 < 80"
     },
     {
       "symbol": "TVSMOTOR",
@@ -757,38 +745,62 @@
     {
       "symbol": "DATAPATTNS",
       "industry": "Capital Goods",
-      "close": 4660.0,
+      "close": 4645.0,
       "rs": 79,
-      "pct_below_high": 6.8,
-      "pct_above_ema20": 5.55,
-      "avg_value_cr": 424.3,
+      "pct_below_high": 7.1,
+      "pct_above_ema20": 4.69,
+      "avg_value_cr": 426.2,
       "high52": 5000.0,
-      "atr": 203.4,
-      "status": "RS 79 < 80; 6.8% below high; 5.5% above 20-EMA"
-    },
-    {
-      "symbol": "INDIGO",
-      "industry": "Services",
-      "close": 5742.0,
-      "rs": 78,
-      "pct_below_high": 1.37,
-      "pct_above_ema20": 3.0,
-      "avg_value_cr": 442.0,
-      "high52": 5822.0,
-      "atr": 132.44,
-      "status": "RS 78 < 80"
+      "atr": 194.79,
+      "status": "RS 79 < 80; 7.1% below high"
     },
     {
       "symbol": "RBLBANK",
       "industry": "Financial Services",
       "close": 416.5,
-      "rs": 77,
+      "rs": 78,
       "pct_below_high": 3.05,
       "pct_above_ema20": 3.56,
       "avg_value_cr": 179.3,
       "high52": 429.6,
       "atr": 12.01,
+      "status": "RS 78 < 80"
+    },
+    {
+      "symbol": "360ONE",
+      "industry": "Financial Services",
+      "close": 1268.0,
+      "rs": 77,
+      "pct_below_high": 2.23,
+      "pct_above_ema20": 3.6,
+      "avg_value_cr": 108.0,
+      "high52": 1296.9,
+      "atr": 33.87,
       "status": "RS 77 < 80"
+    },
+    {
+      "symbol": "PRESTIGE",
+      "industry": "Realty",
+      "close": 1739.4,
+      "rs": 77,
+      "pct_below_high": 8.06,
+      "pct_above_ema20": -0.0,
+      "avg_value_cr": 186.7,
+      "high52": 1891.9,
+      "atr": 62.64,
+      "status": "RS 77 < 80; 8.1% below high"
+    },
+    {
+      "symbol": "SOLARINDS",
+      "industry": "Chemicals",
+      "close": 20100.0,
+      "rs": 77,
+      "pct_below_high": 11.45,
+      "pct_above_ema20": 1.82,
+      "avg_value_cr": 226.1,
+      "high52": 22700.0,
+      "atr": 580.85,
+      "status": "RS 77 < 80; 11.5% below high"
     },
     {
       "symbol": "APOLLOHOSP",
@@ -803,40 +815,16 @@
       "status": "RS 76 < 80"
     },
     {
-      "symbol": "PNBHOUSING",
-      "industry": "Financial Services",
-      "close": 1118.2,
-      "rs": 76,
-      "pct_below_high": 8.82,
-      "pct_above_ema20": -2.0,
-      "avg_value_cr": 69.4,
-      "high52": 1226.3,
-      "atr": 33.94,
-      "status": "RS 76 < 80; 8.8% below high"
-    },
-    {
-      "symbol": "OBEROIRLTY",
-      "industry": "Realty",
-      "close": 1905.2,
-      "rs": 75,
-      "pct_below_high": 4.85,
-      "pct_above_ema20": 1.65,
-      "avg_value_cr": 99.8,
-      "high52": 2002.3,
-      "atr": 53.91,
-      "status": "RS 75 < 80"
-    },
-    {
       "symbol": "ABB",
       "industry": "Capital Goods",
-      "close": 7420.5,
-      "rs": 75,
-      "pct_below_high": 5.26,
-      "pct_above_ema20": 2.66,
-      "avg_value_cr": 206.2,
+      "close": 7434.0,
+      "rs": 76,
+      "pct_below_high": 5.09,
+      "pct_above_ema20": 2.57,
+      "avg_value_cr": 182.4,
       "high52": 7832.29,
-      "atr": 186.58,
-      "status": "RS 75 < 80; 5.3% below high"
+      "atr": 178.53,
+      "status": "RS 76 < 80; 5.1% below high"
     },
     {
       "symbol": "FEDERALBNK",
@@ -851,16 +839,16 @@
       "status": "RS 75 < 80; 7.4% below high"
     },
     {
-      "symbol": "SOLARINDS",
-      "industry": "Chemicals",
-      "close": 19875.0,
+      "symbol": "PNBHOUSING",
+      "industry": "Financial Services",
+      "close": 1122.5,
       "rs": 75,
-      "pct_below_high": 12.44,
-      "pct_above_ema20": 0.88,
-      "avg_value_cr": 223.9,
-      "high52": 22700.0,
-      "atr": 586.3,
-      "status": "RS 75 < 80; 12.4% below high"
+      "pct_below_high": 8.46,
+      "pct_above_ema20": -1.47,
+      "avg_value_cr": 68.8,
+      "high52": 1226.3,
+      "atr": 32.65,
+      "status": "RS 75 < 80; 8.5% below high"
     },
     {
       "symbol": "EICHERMOT",
@@ -875,15 +863,15 @@
       "status": "RS 74 < 80"
     },
     {
-      "symbol": "ABCAPITAL",
-      "industry": "Financial Services",
-      "close": 413.4,
+      "symbol": "TORNTPHARM",
+      "industry": "Healthcare",
+      "close": 5106.5,
       "rs": 74,
-      "pct_below_high": 4.02,
-      "pct_above_ema20": 0.57,
-      "avg_value_cr": 118.9,
-      "high52": 430.7,
-      "atr": 11.28,
+      "pct_below_high": 2.73,
+      "pct_above_ema20": 3.07,
+      "avg_value_cr": 213.1,
+      "high52": 5250.0,
+      "atr": 102.28,
       "status": "RS 74 < 80"
     },
     {
@@ -899,64 +887,76 @@
       "status": "RS 73 < 80"
     },
     {
-      "symbol": "TORNTPHARM",
+      "symbol": "DRREDDY",
       "industry": "Healthcare",
-      "close": 5093.0,
+      "close": 1383.4,
       "rs": 73,
-      "pct_below_high": 2.99,
-      "pct_above_ema20": 3.14,
-      "avg_value_cr": 209.7,
-      "high52": 5250.0,
-      "atr": 103.76,
+      "pct_below_high": 4.74,
+      "pct_above_ema20": -0.33,
+      "avg_value_cr": 295.9,
+      "high52": 1452.3,
+      "atr": 30.91,
       "status": "RS 73 < 80"
     },
     {
       "symbol": "NAUKRI",
       "industry": "Consumer Services",
       "close": 1300.0,
-      "rs": 72,
+      "rs": 73,
       "pct_below_high": 6.31,
       "pct_above_ema20": 5.28,
       "avg_value_cr": 152.1,
       "high52": 1387.57,
       "atr": 36.91,
-      "status": "RS 72 < 80; 6.3% below high; 5.3% above 20-EMA"
+      "status": "RS 73 < 80; 6.3% below high; 5.3% above 20-EMA"
     },
     {
-      "symbol": "HDFCAMC",
-      "industry": "Financial Services",
-      "close": 2758.0,
-      "rs": 71,
-      "pct_below_high": 2.87,
-      "pct_above_ema20": 4.4,
-      "avg_value_cr": 179.3,
-      "high52": 2839.4,
-      "atr": 70.8,
-      "status": "RS 71 < 80"
+      "symbol": "OBEROIRLTY",
+      "industry": "Realty",
+      "close": 1865.0,
+      "rs": 72,
+      "pct_below_high": 6.86,
+      "pct_above_ema20": -0.45,
+      "avg_value_cr": 99.9,
+      "high52": 2002.3,
+      "atr": 54.18,
+      "status": "RS 72 < 80; 6.9% below high"
     },
     {
-      "symbol": "DRREDDY",
+      "symbol": "GAIL",
+      "industry": "Oil Gas & Consumable Fuels",
+      "close": 186.65,
+      "rs": 72,
+      "pct_below_high": 8.05,
+      "pct_above_ema20": -2.91,
+      "avg_value_cr": 253.5,
+      "high52": 203.0,
+      "atr": 5.15,
+      "status": "RS 72 < 80; 8.1% below high"
+    },
+    {
+      "symbol": "SUNPHARMA",
       "industry": "Healthcare",
-      "close": 1372.6,
+      "close": 2042.6,
       "rs": 71,
-      "pct_below_high": 5.49,
-      "pct_above_ema20": -1.15,
-      "avg_value_cr": 292.3,
-      "high52": 1452.3,
-      "atr": 31.39,
-      "status": "RS 71 < 80; 5.5% below high"
+      "pct_below_high": 0.26,
+      "pct_above_ema20": 6.46,
+      "avg_value_cr": 432.9,
+      "high52": 2047.9,
+      "atr": 44.45,
+      "status": "RS 71 < 80; 6.5% above 20-EMA"
     },
     {
-      "symbol": "BAJFINANCE",
+      "symbol": "ABCAPITAL",
       "industry": "Financial Services",
-      "close": 1103.5,
+      "close": 411.35,
       "rs": 71,
-      "pct_below_high": 6.2,
-      "pct_above_ema20": 2.06,
-      "avg_value_cr": 850.6,
-      "high52": 1176.4,
-      "atr": 29.22,
-      "status": "RS 71 < 80; 6.2% below high"
+      "pct_below_high": 4.49,
+      "pct_above_ema20": 0.06,
+      "avg_value_cr": 118.9,
+      "high52": 430.7,
+      "atr": 10.95,
+      "status": "RS 71 < 80"
     },
     {
       "symbol": "ADANIPORTS",
@@ -971,28 +971,28 @@
       "status": "RS 71 < 80; 7.1% below high"
     },
     {
-      "symbol": "GAIL",
-      "industry": "Oil Gas & Consumable Fuels",
-      "close": 186.65,
-      "rs": 71,
-      "pct_below_high": 8.05,
-      "pct_above_ema20": -2.91,
-      "avg_value_cr": 253.5,
-      "high52": 203.0,
-      "atr": 5.15,
-      "status": "RS 71 < 80; 8.1% below high"
+      "symbol": "HDFCAMC",
+      "industry": "Financial Services",
+      "close": 2716.0,
+      "rs": 70,
+      "pct_below_high": 4.35,
+      "pct_above_ema20": 2.53,
+      "avg_value_cr": 183.5,
+      "high52": 2839.4,
+      "atr": 72.18,
+      "status": "RS 70 < 80"
     },
     {
-      "symbol": "SUNPHARMA",
-      "industry": "Healthcare",
-      "close": 2042.6,
-      "rs": 70,
-      "pct_below_high": 0.26,
-      "pct_above_ema20": 6.46,
-      "avg_value_cr": 432.9,
-      "high52": 2047.9,
-      "atr": 44.45,
-      "status": "RS 70 < 80; 6.5% above 20-EMA"
+      "symbol": "BAJFINANCE",
+      "industry": "Financial Services",
+      "close": 1094.7,
+      "rs": 69,
+      "pct_below_high": 6.94,
+      "pct_above_ema20": 1.13,
+      "avg_value_cr": 826.6,
+      "high52": 1176.4,
+      "atr": 28.79,
+      "status": "RS 69 < 80; 6.9% below high"
     },
     {
       "symbol": "SBIN",
@@ -1021,38 +1021,38 @@
     {
       "symbol": "PIDILITIND",
       "industry": "Chemicals",
-      "close": 1644.7,
-      "rs": 66,
-      "pct_below_high": 3.68,
-      "pct_above_ema20": 3.92,
-      "avg_value_cr": 158.3,
+      "close": 1636.0,
+      "rs": 67,
+      "pct_below_high": 4.19,
+      "pct_above_ema20": 3.04,
+      "avg_value_cr": 155.8,
       "high52": 1707.5,
-      "atr": 38.43,
-      "status": "RS 66 < 80"
+      "atr": 37.17,
+      "status": "RS 67 < 80"
     },
     {
       "symbol": "TITAN",
       "industry": "Consumer Durables",
       "close": 4784.5,
-      "rs": 66,
+      "rs": 67,
       "pct_below_high": 7.75,
       "pct_above_ema20": 1.21,
       "avg_value_cr": 542.8,
       "high52": 5186.7,
       "atr": 124.61,
-      "status": "RS 66 < 80; 7.8% below high"
+      "status": "RS 67 < 80; 7.8% below high"
     },
     {
       "symbol": "INDIANB",
       "industry": "Financial Services",
       "close": 918.55,
-      "rs": 65,
+      "rs": 66,
       "pct_below_high": 6.27,
       "pct_above_ema20": -0.21,
       "avg_value_cr": 152.7,
       "high52": 980.02,
       "atr": 23.24,
-      "status": "RS 65 < 80; 6.3% below high"
+      "status": "RS 66 < 80; 6.3% below high"
     },
     {
       "symbol": "LT",
@@ -1081,14 +1081,14 @@
     {
       "symbol": "ENRIN",
       "industry": "Capital Goods",
-      "close": 3390.0,
+      "close": 3410.0,
       "rs": 63,
-      "pct_below_high": 14.57,
-      "pct_above_ema20": 4.58,
-      "avg_value_cr": 258.9,
+      "pct_below_high": 14.06,
+      "pct_above_ema20": 4.68,
+      "avg_value_cr": 257.2,
       "high52": 3968.0,
-      "atr": 121.45,
-      "status": "RS 63 < 80; 14.6% below high"
+      "atr": 116.14,
+      "status": "RS 63 < 80; 14.1% below high"
     },
     {
       "symbol": "CDSL",
@@ -1103,40 +1103,16 @@
       "status": "RS 62 < 80; 8.6% below high"
     },
     {
-      "symbol": "CHOLAFIN",
-      "industry": "Financial Services",
-      "close": 1778.3,
+      "symbol": "BIOCON",
+      "industry": "Healthcare",
+      "close": 421.0,
       "rs": 61,
-      "pct_below_high": 8.92,
-      "pct_above_ema20": 0.21,
-      "avg_value_cr": 275.2,
-      "high52": 1952.5,
-      "atr": 46.99,
-      "status": "RS 61 < 80; 8.9% below high"
-    },
-    {
-      "symbol": "GODREJPROP",
-      "industry": "Realty",
-      "close": 1911.0,
-      "rs": 61,
-      "pct_below_high": 12.34,
-      "pct_above_ema20": 3.05,
-      "avg_value_cr": 151.6,
-      "high52": 2180.0,
-      "atr": 68.14,
-      "status": "RS 61 < 80; 12.3% below high"
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "industry": "Financial Services",
-      "close": 986.0,
-      "rs": 60,
-      "pct_below_high": 8.52,
-      "pct_above_ema20": 4.18,
-      "avg_value_cr": 350.3,
-      "high52": 1077.85,
-      "atr": 26.98,
-      "status": "RS 60 < 80; 8.5% below high"
+      "pct_below_high": 5.85,
+      "pct_above_ema20": 9.57,
+      "avg_value_cr": 142.1,
+      "high52": 447.15,
+      "atr": 10.65,
+      "status": "RS 61 < 80; 5.8% below high; 9.6% above 20-EMA"
     },
     {
       "symbol": "LICHSGFIN",
@@ -1151,16 +1127,28 @@
       "status": "RS 60 < 80; 9.6% below high"
     },
     {
-      "symbol": "MAXHEALTH",
-      "industry": "Healthcare",
-      "close": 1094.3,
+      "symbol": "GODREJPROP",
+      "industry": "Realty",
+      "close": 1908.1,
       "rs": 59,
-      "pct_below_high": 6.3,
-      "pct_above_ema20": 4.11,
-      "avg_value_cr": 343.9,
-      "high52": 1167.9,
-      "atr": 30.32,
-      "status": "RS 59 < 80; 6.3% below high"
+      "pct_below_high": 12.47,
+      "pct_above_ema20": 2.61,
+      "avg_value_cr": 153.2,
+      "high52": 2180.0,
+      "atr": 67.5,
+      "status": "RS 59 < 80; 12.5% below high"
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "industry": "Automobile and Auto Components",
+      "close": 10763.0,
+      "rs": 59,
+      "pct_below_high": 13.69,
+      "pct_above_ema20": 2.78,
+      "avg_value_cr": 470.9,
+      "high52": 12470.0,
+      "atr": 277.95,
+      "status": "RS 59 < 80; 13.7% below high"
     },
     {
       "symbol": "JSWSTEEL",
@@ -1173,6 +1161,30 @@
       "high52": 1370.0,
       "atr": 27.44,
       "status": "RS 58 < 80"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "industry": "Healthcare",
+      "close": 1096.4,
+      "rs": 58,
+      "pct_below_high": 6.12,
+      "pct_above_ema20": 3.89,
+      "avg_value_cr": 308.6,
+      "high52": 1167.9,
+      "atr": 30.17,
+      "status": "RS 58 < 80; 6.1% below high"
+    },
+    {
+      "symbol": "GRASIM",
+      "industry": "Construction Materials",
+      "close": 3144.7,
+      "rs": 58,
+      "pct_below_high": 7.81,
+      "pct_above_ema20": 0.92,
+      "avg_value_cr": 218.6,
+      "high52": 3411.1,
+      "atr": 72.5,
+      "status": "RS 58 < 80; 7.8% below high"
     },
     {
       "symbol": "IDFCFIRSTB",
@@ -1199,40 +1211,40 @@
       "status": "RS 57 < 80; 8.9% below high"
     },
     {
-      "symbol": "GRASIM",
-      "industry": "Construction Materials",
-      "close": 3122.9,
+      "symbol": "INDUSINDBK",
+      "industry": "Financial Services",
+      "close": 963.7,
       "rs": 56,
-      "pct_below_high": 8.45,
-      "pct_above_ema20": 0.32,
-      "avg_value_cr": 226.3,
-      "high52": 3411.1,
-      "atr": 74.08,
-      "status": "RS 56 < 80; 8.4% below high"
+      "pct_below_high": 10.59,
+      "pct_above_ema20": 1.65,
+      "avg_value_cr": 358.6,
+      "high52": 1077.85,
+      "atr": 28.48,
+      "status": "RS 56 < 80; 10.6% below high"
     },
     {
-      "symbol": "BIOCON",
-      "industry": "Healthcare",
-      "close": 411.0,
-      "rs": 55,
-      "pct_below_high": 8.08,
-      "pct_above_ema20": 8.05,
-      "avg_value_cr": 127.9,
-      "high52": 447.15,
-      "atr": 9.98,
-      "status": "RS 55 < 80; 8.1% below high; 8.1% above 20-EMA"
+      "symbol": "CHOLAFIN",
+      "industry": "Financial Services",
+      "close": 1757.0,
+      "rs": 53,
+      "pct_below_high": 10.01,
+      "pct_above_ema20": -0.89,
+      "avg_value_cr": 271.1,
+      "high52": 1952.5,
+      "atr": 46.81,
+      "status": "RS 53 < 80; 10.0% below high"
     },
     {
       "symbol": "ASIANPAINT",
       "industry": "Consumer Durables",
-      "close": 2628.7,
-      "rs": 55,
-      "pct_below_high": 10.65,
-      "pct_above_ema20": 2.44,
-      "avg_value_cr": 231.6,
+      "close": 2611.2,
+      "rs": 53,
+      "pct_below_high": 11.24,
+      "pct_above_ema20": 1.59,
+      "avg_value_cr": 223.6,
       "high52": 2941.96,
-      "atr": 58.5,
-      "status": "RS 55 < 80; 10.6% below high"
+      "atr": 56.63,
+      "status": "RS 53 < 80; 11.2% below high"
     },
     {
       "symbol": "HEROMOTOCO",
