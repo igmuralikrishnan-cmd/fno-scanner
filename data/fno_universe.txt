@@ -1,4 +1,4 @@
-# NSE F&O stocks, fetched 2026-12-30
+# NSE F&O stocks, fetched 2026-12-31
 ADANIENSOL
 ADANIPOWER
 AMBER
