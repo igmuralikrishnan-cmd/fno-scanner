@@ -1,4 +1,4 @@
-# NSE F&O stocks, fetched 2027-01-01
+# NSE F&O stocks, fetched 2027-01-02
 ADANIENSOL
 ADANIPOWER
 AMBER
